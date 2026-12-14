@@ -6,7 +6,7 @@ services:
       args:
         NETWORK: hoodi
         P2P_PORT: 9704
-        UPSTREAM_VERSION: v8.4.0-rc.1
+        UPSTREAM_VERSION: v8.4.0-rc.2
     ports:
       - "9704:9704"
       - "9704:9704/udp"
@@ -17,4 +17,4 @@ services:
     build:
       args:
         NETWORK: hoodi
-        UPSTREAM_VERSION: v8.4.0-rc.1
+        UPSTREAM_VERSION: v8.4.0-rc.2

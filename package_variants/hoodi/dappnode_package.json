@@ -22,7 +22,7 @@
     {
       "arg": "UPSTREAM_VERSION",
       "repo": "sigp/lighthouse",
-      "version": "v8.4.0-rc.1"
+      "version": "v8.4.0-rc.2"
     }
   ]
 }
