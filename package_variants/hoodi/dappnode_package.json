@@ -17,7 +17,7 @@
     "ui": "http://brain.web3signer-hoodi.dappnode"
   },
   "name": "lighthouse-hoodi.dnp.dappnode.eth",
-  "version": "0.1.17",
+  "version": "0.1.18",
   "upstream": [
     {
       "arg": "UPSTREAM_VERSION",
